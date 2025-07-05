@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "devices": "Appareils",
+    "documents": "Documents",
+    "settings": "Paramètres",
+    "deviceDetails": "Détails de l'appareil"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "saving": "Enregistrement...",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "confirm": "Confirmer"
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "language": {
+    "en": "Anglais",
+    "fr": "Français"
+  },
+  "devices": {
+    "title": "Appareils IoT",
+    "add": "Ajouter un appareil",
+    "search": "Rechercher des appareils...",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cet appareil ?",
+    "filter": {
+      "allStatuses": "Tous les statuts",
+      "allTypes": "Tous les types"
+    },
+    "status": {
+      "connected": "Connecté",
+      "disconnected": "Déconnecté",
+      "outOfService": "Hors service"
+    },
+    "type": {
+      "sensor": "Capteur",
+      "actuator": "Actionneur",
+      "gateway": "Passerelle",
+      "controller": "Contrôleur"
+    },
+    "table": {
+      "device": "Appareil",
+      "type": "Type",
+      "status": "Statut",
+      "lastPing": "Dernier ping",
+      "actions": "Actions"
+    },
+    "form": {
+      "name": "Nom de l'appareil",
+      "type": "Type d'appareil",
+      "description": "Description",
+      "location": "Emplacement",
+      "ipAddress": "Adresse IP",
+      "macAddress": "Adresse MAC",
+      "firmware": "Version du firmware"
+    },
+    "actions": {
+      "view": "Voir les détails de l'appareil",
+      "delete": "Supprimer l'appareil"
+    }
+  },
+  "documents": {
+    "upload": "Téléverser un document",
+    "name": "Nom",
+    "type": "Type",
+    "size": "Taille",
+    "lastModified": "Dernière modification",
+    "actions": "Actions",
+    "download": "Télécharger"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue sur votre tableau de bord IoT",
+    "summary": "Résumé des appareils",
+    "totalDevices": "Appareils totaux",
+    "activeDevices": "Appareils actifs"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "appearance": "Apparence",
+    "language": "Langue",
+    "display": {
+      "title": "Affichage",
+      "compactView": "Vue compacte",
+      "showStatistics": "Afficher les statistiques",
+      "enableAnimations": "Activer les animations",
+      "showTips": "Afficher les conseils"
+      
+    },
+    
+    "theme": "Thème",
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair",
+    "systemMode": "Mode système",
+    "languageAndRegion": "Langue et région",
+    "region": "Région",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+
+  
+    "edit": "Modifier",
+    "view": "Voir",
+    "colorScheme": "Schéma de couleur",
+    "notifications": {
+      "title": "Notifications",
+      "deviceStatus": "Statut de l'appareil",
+      "alerts": "Alertes",
+      "updates": "Mises à jour",
+      "maintenance": "Maintenance"
+    
+    }
+  }
+} 

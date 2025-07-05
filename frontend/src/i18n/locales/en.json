@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "devices": "Devices",
+    "documents": "Documents",
+    "settings": "Settings",
+    "deviceDetails": "Device Details"
+  },
+  "common": {
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "en": "English",
+    "fr": "French"
+  },
+  "devices": {
+    "title": "IoT Devices",
+    "add": "Add Device",
+    "search": "Search devices...",
+    "deleteConfirm": "Are you sure you want to delete this device?",
+    "filter": {
+      "allStatuses": "All Statuses",
+      "allTypes": "All Types"
+    },
+    "status": {
+      "connected": "Connected",
+      "disconnected": "Disconnected",
+      "outOfService": "Out of Service"
+    },
+    "type": {
+      "sensor": "Sensor",
+      "actuator": "Actuator",
+      "gateway": "Gateway",
+      "controller": "Controller"
+    },
+    "table": {
+      "device": "Device",
+      "type": "Type",
+      "status": "Status",
+      "lastPing": "Last Ping",
+      "actions": "Actions"
+    },
+    "form": {
+      "name": "Device Name",
+      "type": "Device Type",
+      "description": "Description",
+      "location": "Location",
+      "ipAddress": "IP Address",
+      "macAddress": "MAC Address",
+      "firmware": "Firmware Version"
+    },
+    "actions": {
+      "view": "View Device Details",
+      "delete": "Delete Device"
+    }
+  },
+  "documents": {
+    "upload": "Upload Document",
+    "name": "Name",
+    "type": "Type",
+    "size": "Size",
+    "lastModified": "Last Modified",
+    "actions": "Actions",
+    "download": "Download"
+  },
+  "dashboard": {
+    "welcome": "Welcome to your IoT Dashboard",
+    "summary": "Device Summary",
+    "totalDevices": "Total Devices",
+    "activeDevices": "Active Devices"
+  },
+  "settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "language": "Language",
+    "display": {
+      "title": "Display",
+      "compactView": "Compact View",
+      "showStatistics": "Show Statistics",
+      "enableAnimations": "Enable Animations",
+      "showTips": "Show Tips"
+      
+    },
+    
+    "theme": "Theme",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "systemMode": "System Mode",
+    "languageAndRegion": "Language and Region",
+    "region": "Region",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+
+  
+    "edit": "Edit",
+    "view": "View",
+    "colorScheme": "Color Scheme",
+    "notifications": {
+      "title": "Notifications",
+      "deviceStatus": "Device Status",
+      "alerts": "Alerts",
+      "updates": "Updates",
+      "maintenance": "Maintenance"
+    
+    }
+  }
+} 

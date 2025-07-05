@@ -1,0 +1,55 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://root:123456@localhost:5432/iot_dashboard?schema=public"
+}
+
+enum DeviceType {
+  sensor
+  actuator
+  gateway
+  controller
+}
+
+enum DeviceStatus {
+  connected
+  disconnected
+  out_of_service
+}
+
+model Device {
+  id          String          @id @default(uuid())
+  name        String          @unique
+  type        DeviceType
+  status      DeviceStatus    @default(disconnected)
+  description String?
+  location    String?
+  ipAddress   String?
+  macAddress  String?
+  firmware    String?
+  lastPing    DateTime?
+  batteryLevel Float?
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+  data        TimeSeriesData[]
+}
+
+model TimeSeriesData {
+  id        String   @id @default(uuid())
+  deviceId  String
+  timestamp DateTime @default(now())
+  value     Float
+  metadata  Json?
+  device    Device   @relation(fields: [deviceId], references: [id], onDelete: Cascade)
+
+  @@index([deviceId])
+}
