@@ -232,7 +232,7 @@ export const AppLayout: React.FC = () => {
                   )}
                 </button>
                 {themeMenuOpen && (
-                  <div className="absolute right-0 mt-2 w-48 py-2 bg-white dark:bg-gray-900 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 animate-fade-in">
+                  <div className="absolute right-0 mt-2 w-48 py-2 bg-white dark:bg-gray-900 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 animate-fade-in z-50">
                     {themeOptions.map((option) => (
                       <button
                         key={option.value}
@@ -262,7 +262,7 @@ export const AppLayout: React.FC = () => {
                   <Globe2 className="w-5 h-5 text-gray-700 dark:text-gray-300" />
                 </button>
                 {langMenuOpen && (
-                  <div className="absolute right-0 mt-2 w-48 py-2 bg-white dark:bg-gray-900 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 animate-fade-in">
+                  <div className="absolute right-0 mt-2 w-48 py-2 bg-white dark:bg-gray-900 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 animate-fade-in z-50">
                     {languageOptions.map((option) => (
                       <button
                         key={option.value}
